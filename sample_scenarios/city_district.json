@@ -1,0 +1,2455 @@
+{
+ "id": "district-east",
+ "name": "East Business District (simulated)",
+ "nodes": [
+  {
+   "id": "N00",
+   "x": -360.0,
+   "z": -270.0
+  },
+  {
+   "id": "N01",
+   "x": -270.0,
+   "z": -270.0
+  },
+  {
+   "id": "N02",
+   "x": -180.0,
+   "z": -270.0
+  },
+  {
+   "id": "N03",
+   "x": -90.0,
+   "z": -270.0
+  },
+  {
+   "id": "N04",
+   "x": 0.0,
+   "z": -270.0
+  },
+  {
+   "id": "N05",
+   "x": 90.0,
+   "z": -270.0
+  },
+  {
+   "id": "N06",
+   "x": 180.0,
+   "z": -270.0
+  },
+  {
+   "id": "N07",
+   "x": 270.0,
+   "z": -270.0
+  },
+  {
+   "id": "N08",
+   "x": 360.0,
+   "z": -270.0
+  },
+  {
+   "id": "N10",
+   "x": -360.0,
+   "z": -180.0
+  },
+  {
+   "id": "N11",
+   "x": -263.2,
+   "z": -177.9
+  },
+  {
+   "id": "N12",
+   "x": -188.4,
+   "z": -183.1
+  },
+  {
+   "id": "N13",
+   "x": -90.0,
+   "z": -186.9
+  },
+  {
+   "id": "N14",
+   "x": 8.1,
+   "z": -182.4
+  },
+  {
+   "id": "N15",
+   "x": 83.8,
+   "z": -174.3
+  },
+  {
+   "id": "N16",
+   "x": 173.2,
+   "z": -172.3
+  },
+  {
+   "id": "N17",
+   "x": 269.2,
+   "z": -179.1
+  },
+  {
+   "id": "N18",
+   "x": 360.0,
+   "z": -180.0
+  },
+  {
+   "id": "N20",
+   "x": -360.0,
+   "z": -90.0
+  },
+  {
+   "id": "N21",
+   "x": -263.4,
+   "z": -94.8
+  },
+  {
+   "id": "N22",
+   "x": -175.0,
+   "z": -95.2
+  },
+  {
+   "id": "N23",
+   "x": -81.6,
+   "z": -82.9
+  },
+  {
+   "id": "N24",
+   "x": 4.6,
+   "z": -85.3
+  },
+  {
+   "id": "N25",
+   "x": 91.5,
+   "z": -85.9
+  },
+  {
+   "id": "N26",
+   "x": 173.2,
+   "z": -90.4
+  },
+  {
+   "id": "N27",
+   "x": 275.9,
+   "z": -95.4
+  },
+  {
+   "id": "N28",
+   "x": 360.0,
+   "z": -90.0
+  },
+  {
+   "id": "N30",
+   "x": -360.0,
+   "z": 0.0
+  },
+  {
+   "id": "N31",
+   "x": -270.9,
+   "z": -2.1
+  },
+  {
+   "id": "N32",
+   "x": -171.1,
+   "z": -2.0
+  },
+  {
+   "id": "N33",
+   "x": -98.5,
+   "z": -7.3
+  },
+  {
+   "id": "N34",
+   "x": 3.9,
+   "z": 8.9
+  },
+  {
+   "id": "N35",
+   "x": 89.9,
+   "z": -0.2
+  },
+  {
+   "id": "N36",
+   "x": 180.9,
+   "z": 4.5
+  },
+  {
+   "id": "N37",
+   "x": 265.0,
+   "z": 2.0
+  },
+  {
+   "id": "N38",
+   "x": 360.0,
+   "z": 0.0
+  },
+  {
+   "id": "N40",
+   "x": -360.0,
+   "z": 90.0
+  },
+  {
+   "id": "N41",
+   "x": -272.7,
+   "z": 97.7
+  },
+  {
+   "id": "N42",
+   "x": -182.8,
+   "z": 91.8
+  },
+  {
+   "id": "N43",
+   "x": -93.5,
+   "z": 82.9
+  },
+  {
+   "id": "N44",
+   "x": -7.8,
+   "z": 95.6
+  },
+  {
+   "id": "N45",
+   "x": 95.0,
+   "z": 87.7
+  },
+  {
+   "id": "N46",
+   "x": 183.3,
+   "z": 93.2
+  },
+  {
+   "id": "N47",
+   "x": 277.2,
+   "z": 98.2
+  },
+  {
+   "id": "N48",
+   "x": 360.0,
+   "z": 90.0
+  },
+  {
+   "id": "N50",
+   "x": -360.0,
+   "z": 180.0
+  },
+  {
+   "id": "N51",
+   "x": -263.1,
+   "z": 179.8
+  },
+  {
+   "id": "N52",
+   "x": -182.2,
+   "z": 175.4
+  },
+  {
+   "id": "N53",
+   "x": -83.2,
+   "z": 173.9
+  },
+  {
+   "id": "N54",
+   "x": -7.8,
+   "z": 185.5
+  },
+  {
+   "id": "N55",
+   "x": 94.9,
+   "z": 179.7
+  },
+  {
+   "id": "N56",
+   "x": 186.1,
+   "z": 171.9
+  },
+  {
+   "id": "N57",
+   "x": 265.6,
+   "z": 176.2
+  },
+  {
+   "id": "N58",
+   "x": 360.0,
+   "z": 180.0
+  },
+  {
+   "id": "N60",
+   "x": -360.0,
+   "z": 270.0
+  },
+  {
+   "id": "N61",
+   "x": -270.0,
+   "z": 270.0
+  },
+  {
+   "id": "N62",
+   "x": -180.0,
+   "z": 270.0
+  },
+  {
+   "id": "N63",
+   "x": -90.0,
+   "z": 270.0
+  },
+  {
+   "id": "N64",
+   "x": 0.0,
+   "z": 270.0
+  },
+  {
+   "id": "N65",
+   "x": 90.0,
+   "z": 270.0
+  },
+  {
+   "id": "N66",
+   "x": 180.0,
+   "z": 270.0
+  },
+  {
+   "id": "N67",
+   "x": 270.0,
+   "z": 270.0
+  },
+  {
+   "id": "N68",
+   "x": 360.0,
+   "z": 270.0
+  }
+ ],
+ "edges": [
+  {
+   "id": "R000",
+   "a": "N00",
+   "b": "N01",
+   "name": "Lakeview Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.39
+  },
+  {
+   "id": "R001",
+   "a": "N01",
+   "b": "N02",
+   "name": "Lakeview Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.17
+  },
+  {
+   "id": "R002",
+   "a": "N02",
+   "b": "N03",
+   "name": "Lakeview Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.26
+  },
+  {
+   "id": "R003",
+   "a": "N03",
+   "b": "N04",
+   "name": "Lakeview Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.16
+  },
+  {
+   "id": "R004",
+   "a": "N04",
+   "b": "N05",
+   "name": "Lakeview Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.36
+  },
+  {
+   "id": "R005",
+   "a": "N05",
+   "b": "N06",
+   "name": "Lakeview Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.05
+  },
+  {
+   "id": "R006",
+   "a": "N06",
+   "b": "N07",
+   "name": "Lakeview Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.32
+  },
+  {
+   "id": "R007",
+   "a": "N07",
+   "b": "N08",
+   "name": "Lakeview Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.43
+  },
+  {
+   "id": "R008",
+   "a": "N10",
+   "b": "N11",
+   "name": "Hosur Main Road",
+   "length": 96.8,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.06
+  },
+  {
+   "id": "R009",
+   "a": "N11",
+   "b": "N12",
+   "name": "Hosur Main Road",
+   "length": 75.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.29
+  },
+  {
+   "id": "R010",
+   "a": "N13",
+   "b": "N14",
+   "name": "Hosur Main Road",
+   "length": 98.2,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.31
+  },
+  {
+   "id": "R011",
+   "a": "N14",
+   "b": "N15",
+   "name": "Hosur Main Road",
+   "length": 76.1,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.39
+  },
+  {
+   "id": "R012",
+   "a": "N15",
+   "b": "N16",
+   "name": "Hosur Main Road",
+   "length": 89.4,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.28
+  },
+  {
+   "id": "R013",
+   "a": "N16",
+   "b": "N17",
+   "name": "Hosur Main Road",
+   "length": 96.2,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.15
+  },
+  {
+   "id": "R014",
+   "a": "N17",
+   "b": "N18",
+   "name": "Hosur Main Road",
+   "length": 90.8,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.21
+  },
+  {
+   "id": "R015",
+   "a": "N20",
+   "b": "N21",
+   "name": "Temple Street",
+   "length": 96.7,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.43
+  },
+  {
+   "id": "R016",
+   "a": "N21",
+   "b": "N22",
+   "name": "Temple Street",
+   "length": 88.4,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.41
+  },
+  {
+   "id": "R017",
+   "a": "N22",
+   "b": "N23",
+   "name": "Temple Street",
+   "length": 94.2,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.1
+  },
+  {
+   "id": "R018",
+   "a": "N23",
+   "b": "N24",
+   "name": "Temple Street",
+   "length": 86.2,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.09
+  },
+  {
+   "id": "R019",
+   "a": "N24",
+   "b": "N25",
+   "name": "Temple Street",
+   "length": 86.9,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.09
+  },
+  {
+   "id": "R020",
+   "a": "N25",
+   "b": "N26",
+   "name": "Temple Street",
+   "length": 81.8,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.06
+  },
+  {
+   "id": "R021",
+   "a": "N26",
+   "b": "N27",
+   "name": "Temple Street",
+   "length": 102.8,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.23
+  },
+  {
+   "id": "R022",
+   "a": "N27",
+   "b": "N28",
+   "name": "Temple Street",
+   "length": 84.3,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.11
+  },
+  {
+   "id": "R023",
+   "a": "N30",
+   "b": "N31",
+   "name": "Station Road",
+   "length": 89.1,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.64
+  },
+  {
+   "id": "R024",
+   "a": "N31",
+   "b": "N32",
+   "name": "Station Road",
+   "length": 99.8,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.54
+  },
+  {
+   "id": "R025",
+   "a": "N32",
+   "b": "N33",
+   "name": "Station Road",
+   "length": 72.8,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.31
+  },
+  {
+   "id": "R026",
+   "a": "N33",
+   "b": "N34",
+   "name": "Station Road",
+   "length": 103.7,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.49
+  },
+  {
+   "id": "R027",
+   "a": "N34",
+   "b": "N35",
+   "name": "Station Road",
+   "length": 86.5,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.4
+  },
+  {
+   "id": "R028",
+   "a": "N35",
+   "b": "N36",
+   "name": "Station Road",
+   "length": 91.1,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.47
+  },
+  {
+   "id": "R029",
+   "a": "N36",
+   "b": "N37",
+   "name": "Station Road",
+   "length": 84.1,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.35
+  },
+  {
+   "id": "R030",
+   "a": "N37",
+   "b": "N38",
+   "name": "Station Road",
+   "length": 95.0,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.32
+  },
+  {
+   "id": "R031",
+   "a": "N40",
+   "b": "N41",
+   "name": "Cubbon Avenue",
+   "length": 87.6,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.12
+  },
+  {
+   "id": "R032",
+   "a": "N42",
+   "b": "N43",
+   "name": "Cubbon Avenue",
+   "length": 89.7,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.2
+  },
+  {
+   "id": "R033",
+   "a": "N43",
+   "b": "N44",
+   "name": "Cubbon Avenue",
+   "length": 86.6,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.33
+  },
+  {
+   "id": "R034",
+   "a": "N44",
+   "b": "N45",
+   "name": "Cubbon Avenue",
+   "length": 103.1,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.27
+  },
+  {
+   "id": "R035",
+   "a": "N45",
+   "b": "N46",
+   "name": "Cubbon Avenue",
+   "length": 88.5,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.07
+  },
+  {
+   "id": "R036",
+   "a": "N46",
+   "b": "N47",
+   "name": "Cubbon Avenue",
+   "length": 94.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.33
+  },
+  {
+   "id": "R037",
+   "a": "N47",
+   "b": "N48",
+   "name": "Cubbon Avenue",
+   "length": 83.2,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.4
+  },
+  {
+   "id": "R038",
+   "a": "N50",
+   "b": "N51",
+   "name": "Outer Ring Road",
+   "length": 96.9,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.36
+  },
+  {
+   "id": "R039",
+   "a": "N51",
+   "b": "N52",
+   "name": "Outer Ring Road",
+   "length": 81.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.37
+  },
+  {
+   "id": "R040",
+   "a": "N52",
+   "b": "N53",
+   "name": "Outer Ring Road",
+   "length": 99.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.05
+  },
+  {
+   "id": "R041",
+   "a": "N54",
+   "b": "N55",
+   "name": "Outer Ring Road",
+   "length": 102.9,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.24
+  },
+  {
+   "id": "R042",
+   "a": "N55",
+   "b": "N56",
+   "name": "Outer Ring Road",
+   "length": 91.5,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.08
+  },
+  {
+   "id": "R043",
+   "a": "N56",
+   "b": "N57",
+   "name": "Outer Ring Road",
+   "length": 79.6,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.36
+  },
+  {
+   "id": "R044",
+   "a": "N57",
+   "b": "N58",
+   "name": "Outer Ring Road",
+   "length": 94.5,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.12
+  },
+  {
+   "id": "R045",
+   "a": "N60",
+   "b": "N61",
+   "name": "Palace Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.33
+  },
+  {
+   "id": "R046",
+   "a": "N61",
+   "b": "N62",
+   "name": "Palace Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.15
+  },
+  {
+   "id": "R047",
+   "a": "N62",
+   "b": "N63",
+   "name": "Palace Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.33
+  },
+  {
+   "id": "R048",
+   "a": "N63",
+   "b": "N64",
+   "name": "Palace Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.18
+  },
+  {
+   "id": "R049",
+   "a": "N64",
+   "b": "N65",
+   "name": "Palace Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.07
+  },
+  {
+   "id": "R050",
+   "a": "N65",
+   "b": "N66",
+   "name": "Palace Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.21
+  },
+  {
+   "id": "R051",
+   "a": "N66",
+   "b": "N67",
+   "name": "Palace Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.17
+  },
+  {
+   "id": "R052",
+   "a": "N67",
+   "b": "N68",
+   "name": "Palace Road",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.41
+  },
+  {
+   "id": "R053",
+   "a": "N00",
+   "b": "N10",
+   "name": "1st Cross",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.17
+  },
+  {
+   "id": "R054",
+   "a": "N10",
+   "b": "N20",
+   "name": "1st Cross",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.25
+  },
+  {
+   "id": "R055",
+   "a": "N20",
+   "b": "N30",
+   "name": "1st Cross",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.27
+  },
+  {
+   "id": "R056",
+   "a": "N30",
+   "b": "N40",
+   "name": "1st Cross",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.43
+  },
+  {
+   "id": "R057",
+   "a": "N40",
+   "b": "N50",
+   "name": "1st Cross",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.09
+  },
+  {
+   "id": "R058",
+   "a": "N50",
+   "b": "N60",
+   "name": "1st Cross",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.29
+  },
+  {
+   "id": "R059",
+   "a": "N01",
+   "b": "N11",
+   "name": "Sarjapur Road",
+   "length": 92.4,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.25
+  },
+  {
+   "id": "R060",
+   "a": "N11",
+   "b": "N21",
+   "name": "Sarjapur Road",
+   "length": 83.1,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.34
+  },
+  {
+   "id": "R061",
+   "a": "N21",
+   "b": "N31",
+   "name": "Sarjapur Road",
+   "length": 93.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.44
+  },
+  {
+   "id": "R062",
+   "a": "N31",
+   "b": "N41",
+   "name": "Sarjapur Road",
+   "length": 99.8,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.17
+  },
+  {
+   "id": "R063",
+   "a": "N41",
+   "b": "N51",
+   "name": "Sarjapur Road",
+   "length": 82.7,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.33
+  },
+  {
+   "id": "R064",
+   "a": "N51",
+   "b": "N61",
+   "name": "Sarjapur Road",
+   "length": 90.5,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.26
+  },
+  {
+   "id": "R065",
+   "a": "N02",
+   "b": "N12",
+   "name": "Church Street",
+   "length": 87.3,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.27
+  },
+  {
+   "id": "R066",
+   "a": "N12",
+   "b": "N22",
+   "name": "Church Street",
+   "length": 88.9,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.08
+  },
+  {
+   "id": "R067",
+   "a": "N22",
+   "b": "N32",
+   "name": "Church Street",
+   "length": 93.3,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.38
+  },
+  {
+   "id": "R068",
+   "a": "N32",
+   "b": "N42",
+   "name": "Church Street",
+   "length": 94.5,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.44
+  },
+  {
+   "id": "R069",
+   "a": "N42",
+   "b": "N52",
+   "name": "Church Street",
+   "length": 83.6,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.19
+  },
+  {
+   "id": "R070",
+   "a": "N52",
+   "b": "N62",
+   "name": "Church Street",
+   "length": 94.6,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.18
+  },
+  {
+   "id": "R071",
+   "a": "N03",
+   "b": "N13",
+   "name": "Brigade Road",
+   "length": 83.1,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.45
+  },
+  {
+   "id": "R072",
+   "a": "N13",
+   "b": "N23",
+   "name": "Brigade Road",
+   "length": 104.3,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.09
+  },
+  {
+   "id": "R073",
+   "a": "N23",
+   "b": "N33",
+   "name": "Brigade Road",
+   "length": 77.5,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.08
+  },
+  {
+   "id": "R074",
+   "a": "N33",
+   "b": "N43",
+   "name": "Brigade Road",
+   "length": 90.3,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.08
+  },
+  {
+   "id": "R075",
+   "a": "N43",
+   "b": "N53",
+   "name": "Brigade Road",
+   "length": 91.6,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.38
+  },
+  {
+   "id": "R076",
+   "a": "N53",
+   "b": "N63",
+   "name": "Brigade Road",
+   "length": 96.3,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.35
+  },
+  {
+   "id": "R077",
+   "a": "N04",
+   "b": "N14",
+   "name": "Residency Road",
+   "length": 88.0,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.45
+  },
+  {
+   "id": "R078",
+   "a": "N14",
+   "b": "N24",
+   "name": "Residency Road",
+   "length": 97.2,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.53
+  },
+  {
+   "id": "R079",
+   "a": "N24",
+   "b": "N34",
+   "name": "Residency Road",
+   "length": 94.2,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.26
+  },
+  {
+   "id": "R080",
+   "a": "N34",
+   "b": "N44",
+   "name": "Residency Road",
+   "length": 87.5,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.54
+  },
+  {
+   "id": "R081",
+   "a": "N44",
+   "b": "N54",
+   "name": "Residency Road",
+   "length": 89.9,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.45
+  },
+  {
+   "id": "R082",
+   "a": "N54",
+   "b": "N64",
+   "name": "Residency Road",
+   "length": 84.9,
+   "speed": 60,
+   "kind": "arterial",
+   "congestion": 0.48
+  },
+  {
+   "id": "R083",
+   "a": "N05",
+   "b": "N15",
+   "name": "Mill Road",
+   "length": 95.9,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.21
+  },
+  {
+   "id": "R084",
+   "a": "N15",
+   "b": "N25",
+   "name": "Mill Road",
+   "length": 88.7,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.21
+  },
+  {
+   "id": "R085",
+   "a": "N25",
+   "b": "N35",
+   "name": "Mill Road",
+   "length": 85.7,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.14
+  },
+  {
+   "id": "R086",
+   "a": "N35",
+   "b": "N45",
+   "name": "Mill Road",
+   "length": 88.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.07
+  },
+  {
+   "id": "R087",
+   "a": "N55",
+   "b": "N65",
+   "name": "Mill Road",
+   "length": 90.4,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.22
+  },
+  {
+   "id": "R088",
+   "a": "N06",
+   "b": "N16",
+   "name": "Ashoka Avenue",
+   "length": 97.9,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.15
+  },
+  {
+   "id": "R089",
+   "a": "N16",
+   "b": "N26",
+   "name": "Ashoka Avenue",
+   "length": 81.9,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.33
+  },
+  {
+   "id": "R090",
+   "a": "N36",
+   "b": "N46",
+   "name": "Ashoka Avenue",
+   "length": 88.7,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.38
+  },
+  {
+   "id": "R091",
+   "a": "N46",
+   "b": "N56",
+   "name": "Ashoka Avenue",
+   "length": 78.7,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.34
+  },
+  {
+   "id": "R092",
+   "a": "N56",
+   "b": "N66",
+   "name": "Ashoka Avenue",
+   "length": 98.3,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.23
+  },
+  {
+   "id": "R093",
+   "a": "N07",
+   "b": "N17",
+   "name": "Infantry Road",
+   "length": 90.9,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.14
+  },
+  {
+   "id": "R094",
+   "a": "N17",
+   "b": "N27",
+   "name": "Infantry Road",
+   "length": 84.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.2
+  },
+  {
+   "id": "R095",
+   "a": "N27",
+   "b": "N37",
+   "name": "Infantry Road",
+   "length": 98.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.24
+  },
+  {
+   "id": "R096",
+   "a": "N37",
+   "b": "N47",
+   "name": "Infantry Road",
+   "length": 97.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.3
+  },
+  {
+   "id": "R097",
+   "a": "N47",
+   "b": "N57",
+   "name": "Infantry Road",
+   "length": 78.9,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.44
+  },
+  {
+   "id": "R098",
+   "a": "N57",
+   "b": "N67",
+   "name": "Infantry Road",
+   "length": 93.9,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.08
+  },
+  {
+   "id": "R099",
+   "a": "N08",
+   "b": "N18",
+   "name": "Market Lane",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.24
+  },
+  {
+   "id": "R100",
+   "a": "N18",
+   "b": "N28",
+   "name": "Market Lane",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.25
+  },
+  {
+   "id": "R101",
+   "a": "N28",
+   "b": "N38",
+   "name": "Market Lane",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.34
+  },
+  {
+   "id": "R102",
+   "a": "N38",
+   "b": "N48",
+   "name": "Market Lane",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.41
+  },
+  {
+   "id": "R103",
+   "a": "N48",
+   "b": "N58",
+   "name": "Market Lane",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.36
+  },
+  {
+   "id": "R104",
+   "a": "N58",
+   "b": "N68",
+   "name": "Market Lane",
+   "length": 90.0,
+   "speed": 40,
+   "kind": "street",
+   "congestion": 0.3
+  }
+ ],
+ "buildings": [
+  {
+   "id": "B000",
+   "x": -296.3,
+   "z": -207.5,
+   "w": 29.0,
+   "d": 22.6,
+   "h": 54.2,
+   "kind": "generic"
+  },
+  {
+   "id": "B001",
+   "x": -296.3,
+   "z": -241.5,
+   "w": 29.6,
+   "d": 29.9,
+   "h": 6.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B002",
+   "x": -330.3,
+   "z": -241.5,
+   "w": 20.4,
+   "d": 28.5,
+   "h": 13.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B003",
+   "x": -330.3,
+   "z": -207.5,
+   "w": 20.1,
+   "d": 24.3,
+   "h": 52.7,
+   "kind": "generic"
+  },
+  {
+   "id": "B100",
+   "x": -242.4,
+   "z": -208.2,
+   "w": 20.5,
+   "d": 22.0,
+   "h": 19.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B101",
+   "x": -208.4,
+   "z": -242.2,
+   "w": 29.4,
+   "d": 21.9,
+   "h": 33.0,
+   "kind": "generic"
+  },
+  {
+   "id": "B102",
+   "x": -208.4,
+   "z": -208.2,
+   "w": 29.6,
+   "d": 28.8,
+   "h": 19.7,
+   "kind": "generic"
+  },
+  {
+   "id": "B200",
+   "x": -154.1,
+   "z": -210.5,
+   "w": 23.6,
+   "d": 23.2,
+   "h": 29.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B201",
+   "x": -120.1,
+   "z": -244.5,
+   "w": 26.0,
+   "d": 25.5,
+   "h": 10.5,
+   "kind": "generic"
+  },
+  {
+   "id": "B300",
+   "x": -26.0,
+   "z": -210.3,
+   "w": 18.2,
+   "d": 24.0,
+   "h": 7.7,
+   "kind": "generic"
+  },
+  {
+   "id": "B301",
+   "x": -60.0,
+   "z": -210.3,
+   "w": 23.3,
+   "d": 23.4,
+   "h": 9.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B400",
+   "x": 28.5,
+   "z": -207.2,
+   "w": 23.4,
+   "d": 28.7,
+   "h": 31.2,
+   "kind": "generic"
+  },
+  {
+   "id": "B401",
+   "x": 62.5,
+   "z": -207.2,
+   "w": 24.8,
+   "d": 28.9,
+   "h": 48.6,
+   "kind": "generic"
+  },
+  {
+   "id": "B500",
+   "x": 131.8,
+   "z": -221.7,
+   "w": 41.6,
+   "d": 39.7,
+   "h": 22.7,
+   "kind": "generic"
+  },
+  {
+   "id": "B600",
+   "x": 240.1,
+   "z": -239.8,
+   "w": 19.0,
+   "d": 28.8,
+   "h": 18.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B601",
+   "x": 206.1,
+   "z": -205.8,
+   "w": 24.0,
+   "d": 24.3,
+   "h": 63.3,
+   "kind": "generic"
+  },
+  {
+   "id": "B602",
+   "x": 206.1,
+   "z": -239.8,
+   "w": 27.6,
+   "d": 22.1,
+   "h": 24.1,
+   "kind": "generic"
+  },
+  {
+   "id": "B603",
+   "x": 240.1,
+   "z": -205.8,
+   "w": 21.5,
+   "d": 25.7,
+   "h": 9.2,
+   "kind": "generic"
+  },
+  {
+   "id": "B700",
+   "x": 314.8,
+   "z": -224.8,
+   "w": 45.5,
+   "d": 34.7,
+   "h": 26.3,
+   "kind": "generic"
+  },
+  {
+   "id": "B010",
+   "x": -294.6,
+   "z": -118.7,
+   "w": 21.3,
+   "d": 27.5,
+   "h": 41.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B011",
+   "x": -294.6,
+   "z": -152.7,
+   "w": 19.2,
+   "d": 29.2,
+   "h": 27.0,
+   "kind": "generic"
+  },
+  {
+   "id": "PARK11",
+   "x": -222.5,
+   "z": -137.8,
+   "w": 60,
+   "d": 56,
+   "h": 0.6,
+   "kind": "park"
+  },
+  {
+   "id": "B210",
+   "x": -150.8,
+   "z": -120.0,
+   "w": 27.9,
+   "d": 20.6,
+   "h": 8.7,
+   "kind": "generic"
+  },
+  {
+   "id": "B211",
+   "x": -116.8,
+   "z": -154.0,
+   "w": 25.3,
+   "d": 25.6,
+   "h": 12.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B310",
+   "x": -56.7,
+   "z": -117.4,
+   "w": 28.4,
+   "d": 23.3,
+   "h": 9.3,
+   "kind": "generic"
+  },
+  {
+   "id": "B311",
+   "x": -56.7,
+   "z": -151.4,
+   "w": 26.2,
+   "d": 20.6,
+   "h": 14.3,
+   "kind": "generic"
+  },
+  {
+   "id": "B410",
+   "x": 30.0,
+   "z": -149.0,
+   "w": 18.1,
+   "d": 22.2,
+   "h": 29.2,
+   "kind": "generic"
+  },
+  {
+   "id": "B411",
+   "x": 30.0,
+   "z": -115.0,
+   "w": 27.1,
+   "d": 25.8,
+   "h": 14.0,
+   "kind": "generic"
+  },
+  {
+   "id": "B412",
+   "x": 64.0,
+   "z": -115.0,
+   "w": 29.7,
+   "d": 24.0,
+   "h": 42.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B510",
+   "x": 113.4,
+   "z": -147.7,
+   "w": 28.9,
+   "d": 20.9,
+   "h": 15.1,
+   "kind": "generic"
+  },
+  {
+   "id": "B511",
+   "x": 147.4,
+   "z": -113.7,
+   "w": 26.1,
+   "d": 28.4,
+   "h": 19.2,
+   "kind": "generic"
+  },
+  {
+   "id": "B512",
+   "x": 147.4,
+   "z": -147.7,
+   "w": 28.9,
+   "d": 29.5,
+   "h": 9.5,
+   "kind": "generic"
+  },
+  {
+   "id": "B513",
+   "x": 113.4,
+   "z": -113.7,
+   "w": 26.9,
+   "d": 26.9,
+   "h": 25.8,
+   "kind": "generic"
+  },
+  {
+   "id": "B610",
+   "x": 205.9,
+   "z": -151.3,
+   "w": 19.5,
+   "d": 20.9,
+   "h": 50.2,
+   "kind": "generic"
+  },
+  {
+   "id": "B611",
+   "x": 239.9,
+   "z": -151.3,
+   "w": 23.6,
+   "d": 23.9,
+   "h": 23.3,
+   "kind": "generic"
+  },
+  {
+   "id": "B612",
+   "x": 239.9,
+   "z": -117.3,
+   "w": 21.0,
+   "d": 23.2,
+   "h": 42.7,
+   "kind": "generic"
+  },
+  {
+   "id": "B613",
+   "x": 205.9,
+   "z": -117.3,
+   "w": 23.7,
+   "d": 18.5,
+   "h": 56.5,
+   "kind": "generic"
+  },
+  {
+   "id": "B710",
+   "x": 299.3,
+   "z": -119.1,
+   "w": 26.8,
+   "d": 29.9,
+   "h": 41.1,
+   "kind": "generic"
+  },
+  {
+   "id": "B711",
+   "x": 299.3,
+   "z": -153.1,
+   "w": 18.4,
+   "d": 27.3,
+   "h": 28.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B020",
+   "x": -330.6,
+   "z": -29.7,
+   "w": 28.4,
+   "d": 24.6,
+   "h": 68.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B021",
+   "x": -330.6,
+   "z": -63.7,
+   "w": 18.3,
+   "d": 29.0,
+   "h": 16.0,
+   "kind": "generic"
+  },
+  {
+   "id": "B022",
+   "x": -296.6,
+   "z": -29.7,
+   "w": 23.5,
+   "d": 22.7,
+   "h": 66.5,
+   "kind": "generic"
+  },
+  {
+   "id": "B120",
+   "x": -220.1,
+   "z": -48.5,
+   "w": 45.2,
+   "d": 42.3,
+   "h": 71.5,
+   "kind": "generic"
+  },
+  {
+   "id": "B220",
+   "x": -114.6,
+   "z": -29.9,
+   "w": 21.0,
+   "d": 19.6,
+   "h": 23.6,
+   "kind": "generic"
+  },
+  {
+   "id": "B221",
+   "x": -114.6,
+   "z": -63.9,
+   "w": 25.4,
+   "d": 25.8,
+   "h": 18.8,
+   "kind": "generic"
+  },
+  {
+   "id": "B320",
+   "x": -59.9,
+   "z": -24.6,
+   "w": 29.1,
+   "d": 24.3,
+   "h": 7.0,
+   "kind": "generic"
+  },
+  {
+   "id": "B321",
+   "x": -25.9,
+   "z": -24.6,
+   "w": 19.7,
+   "d": 18.7,
+   "h": 39.6,
+   "kind": "generic"
+  },
+  {
+   "id": "B322",
+   "x": -59.9,
+   "z": -58.6,
+   "w": 27.1,
+   "d": 25.2,
+   "h": 9.6,
+   "kind": "generic"
+  },
+  {
+   "id": "B420",
+   "x": 30.5,
+   "z": -57.6,
+   "w": 23.2,
+   "d": 18.3,
+   "h": 30.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B421",
+   "x": 30.5,
+   "z": -23.6,
+   "w": 22.8,
+   "d": 23.3,
+   "h": 69.6,
+   "kind": "generic"
+  },
+  {
+   "id": "BLDG-INC",
+   "x": 133.9,
+   "z": -43.0,
+   "w": 46,
+   "d": 40,
+   "h": 58,
+   "kind": "incident"
+  },
+  {
+   "id": "B620",
+   "x": 206.8,
+   "z": -27.8,
+   "w": 18.2,
+   "d": 25.7,
+   "h": 72.8,
+   "kind": "generic"
+  },
+  {
+   "id": "B621",
+   "x": 206.8,
+   "z": -61.8,
+   "w": 27.3,
+   "d": 28.8,
+   "h": 11.3,
+   "kind": "generic"
+  },
+  {
+   "id": "B622",
+   "x": 240.8,
+   "z": -27.8,
+   "w": 19.9,
+   "d": 18.2,
+   "h": 26.1,
+   "kind": "generic"
+  },
+  {
+   "id": "B623",
+   "x": 240.8,
+   "z": -61.8,
+   "w": 21.9,
+   "d": 20.6,
+   "h": 7.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B720",
+   "x": 332.2,
+   "z": -28.9,
+   "w": 28.2,
+   "d": 20.7,
+   "h": 10.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B721",
+   "x": 298.2,
+   "z": -28.9,
+   "w": 25.7,
+   "d": 25.5,
+   "h": 13.3,
+   "kind": "generic"
+  },
+  {
+   "id": "B030",
+   "x": -298.9,
+   "z": 63.4,
+   "w": 19.0,
+   "d": 20.9,
+   "h": 10.8,
+   "kind": "generic"
+  },
+  {
+   "id": "B031",
+   "x": -332.9,
+   "z": 29.4,
+   "w": 23.2,
+   "d": 27.5,
+   "h": 7.7,
+   "kind": "generic"
+  },
+  {
+   "id": "B130",
+   "x": -207.4,
+   "z": 63.4,
+   "w": 24.9,
+   "d": 18.6,
+   "h": 53.2,
+   "kind": "generic"
+  },
+  {
+   "id": "B131",
+   "x": -241.4,
+   "z": 29.4,
+   "w": 25.0,
+   "d": 20.2,
+   "h": 13.3,
+   "kind": "generic"
+  },
+  {
+   "id": "B230",
+   "x": -153.5,
+   "z": 24.4,
+   "w": 24.4,
+   "d": 20.0,
+   "h": 34.1,
+   "kind": "generic"
+  },
+  {
+   "id": "B231",
+   "x": -119.5,
+   "z": 24.4,
+   "w": 23.9,
+   "d": 21.2,
+   "h": 23.0,
+   "kind": "generic"
+  },
+  {
+   "id": "B330",
+   "x": -32.0,
+   "z": 62.0,
+   "w": 27.8,
+   "d": 19.7,
+   "h": 14.8,
+   "kind": "generic"
+  },
+  {
+   "id": "B331",
+   "x": -66.0,
+   "z": 62.0,
+   "w": 22.7,
+   "d": 21.2,
+   "h": 74.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B430",
+   "x": 45.2,
+   "z": 48.0,
+   "w": 43.2,
+   "d": 33.5,
+   "h": 56.8,
+   "kind": "generic"
+  },
+  {
+   "id": "B530",
+   "x": 120.3,
+   "z": 63.3,
+   "w": 25.5,
+   "d": 25.3,
+   "h": 42.0,
+   "kind": "generic"
+  },
+  {
+   "id": "B531",
+   "x": 154.3,
+   "z": 63.3,
+   "w": 29.0,
+   "d": 23.1,
+   "h": 19.0,
+   "kind": "generic"
+  },
+  {
+   "id": "B630",
+   "x": 209.6,
+   "z": 66.5,
+   "w": 18.2,
+   "d": 27.3,
+   "h": 57.6,
+   "kind": "generic"
+  },
+  {
+   "id": "B631",
+   "x": 243.6,
+   "z": 66.5,
+   "w": 22.3,
+   "d": 28.2,
+   "h": 20.1,
+   "kind": "generic"
+  },
+  {
+   "id": "B730",
+   "x": 298.6,
+   "z": 30.5,
+   "w": 23.8,
+   "d": 21.9,
+   "h": 14.6,
+   "kind": "generic"
+  },
+  {
+   "id": "B731",
+   "x": 332.6,
+   "z": 64.5,
+   "w": 27.0,
+   "d": 26.4,
+   "h": 13.8,
+   "kind": "generic"
+  },
+  {
+   "id": "B732",
+   "x": 298.6,
+   "z": 64.5,
+   "w": 21.0,
+   "d": 30.0,
+   "h": 36.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B733",
+   "x": 332.6,
+   "z": 30.5,
+   "w": 27.9,
+   "d": 27.4,
+   "h": 38.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B040",
+   "x": -296.9,
+   "z": 153.9,
+   "w": 27.5,
+   "d": 25.4,
+   "h": 24.6,
+   "kind": "generic"
+  },
+  {
+   "id": "B041",
+   "x": -330.9,
+   "z": 119.9,
+   "w": 28.5,
+   "d": 28.7,
+   "h": 57.2,
+   "kind": "generic"
+  },
+  {
+   "id": "B042",
+   "x": -296.9,
+   "z": 119.9,
+   "w": 24.0,
+   "d": 26.4,
+   "h": 26.1,
+   "kind": "generic"
+  },
+  {
+   "id": "B043",
+   "x": -330.9,
+   "z": 153.9,
+   "w": 25.9,
+   "d": 23.2,
+   "h": 31.0,
+   "kind": "generic"
+  },
+  {
+   "id": "B140",
+   "x": -208.2,
+   "z": 119.2,
+   "w": 26.6,
+   "d": 27.1,
+   "h": 15.7,
+   "kind": "generic"
+  },
+  {
+   "id": "B141",
+   "x": -242.2,
+   "z": 153.2,
+   "w": 27.2,
+   "d": 18.6,
+   "h": 30.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B142",
+   "x": -242.2,
+   "z": 119.2,
+   "w": 24.1,
+   "d": 21.5,
+   "h": 73.5,
+   "kind": "generic"
+  },
+  {
+   "id": "B143",
+   "x": -208.2,
+   "z": 153.2,
+   "w": 21.5,
+   "d": 27.2,
+   "h": 10.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B240",
+   "x": -135.4,
+   "z": 131.0,
+   "w": 44.8,
+   "d": 36.4,
+   "h": 31.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B340",
+   "x": -65.1,
+   "z": 117.5,
+   "w": 20.5,
+   "d": 19.9,
+   "h": 10.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B341",
+   "x": -31.1,
+   "z": 117.5,
+   "w": 27.4,
+   "d": 18.0,
+   "h": 29.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B440",
+   "x": 60.6,
+   "z": 154.1,
+   "w": 18.5,
+   "d": 18.3,
+   "h": 37.1,
+   "kind": "generic"
+  },
+  {
+   "id": "B441",
+   "x": 26.6,
+   "z": 120.1,
+   "w": 24.7,
+   "d": 28.2,
+   "h": 37.8,
+   "kind": "generic"
+  },
+  {
+   "id": "B540",
+   "x": 156.8,
+   "z": 150.1,
+   "w": 29.1,
+   "d": 21.7,
+   "h": 26.1,
+   "kind": "generic"
+  },
+  {
+   "id": "B541",
+   "x": 122.8,
+   "z": 150.1,
+   "w": 26.7,
+   "d": 22.6,
+   "h": 30.8,
+   "kind": "generic"
+  },
+  {
+   "id": "PARK64",
+   "x": 228.1,
+   "z": 134.9,
+   "w": 60,
+   "d": 56,
+   "h": 0.6,
+   "kind": "park"
+  },
+  {
+   "id": "B740",
+   "x": 315.7,
+   "z": 136.1,
+   "w": 39.2,
+   "d": 43.5,
+   "h": 26.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B050",
+   "x": -313.3,
+   "z": 224.9,
+   "w": 38.6,
+   "d": 40.6,
+   "h": 9.2,
+   "kind": "generic"
+  },
+  {
+   "id": "B150",
+   "x": -206.8,
+   "z": 240.8,
+   "w": 28.9,
+   "d": 29.2,
+   "h": 12.6,
+   "kind": "generic"
+  },
+  {
+   "id": "B151",
+   "x": -206.8,
+   "z": 206.8,
+   "w": 18.1,
+   "d": 27.2,
+   "h": 28.2,
+   "kind": "generic"
+  },
+  {
+   "id": "B152",
+   "x": -240.8,
+   "z": 240.8,
+   "w": 26.7,
+   "d": 18.0,
+   "h": 13.8,
+   "kind": "generic"
+  },
+  {
+   "id": "B250",
+   "x": -116.8,
+   "z": 239.3,
+   "w": 22.4,
+   "d": 25.3,
+   "h": 53.5,
+   "kind": "generic"
+  },
+  {
+   "id": "B251",
+   "x": -116.8,
+   "z": 205.3,
+   "w": 23.9,
+   "d": 21.2,
+   "h": 29.6,
+   "kind": "generic"
+  },
+  {
+   "id": "B252",
+   "x": -150.8,
+   "z": 239.3,
+   "w": 29.7,
+   "d": 21.6,
+   "h": 13.8,
+   "kind": "generic"
+  },
+  {
+   "id": "B350",
+   "x": -62.2,
+   "z": 207.8,
+   "w": 27.2,
+   "d": 22.7,
+   "h": 11.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B351",
+   "x": -28.2,
+   "z": 207.8,
+   "w": 24.1,
+   "d": 28.9,
+   "h": 25.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B352",
+   "x": -28.2,
+   "z": 241.8,
+   "w": 23.5,
+   "d": 23.7,
+   "h": 23.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B450",
+   "x": 61.3,
+   "z": 243.3,
+   "w": 21.8,
+   "d": 25.1,
+   "h": 64.9,
+   "kind": "generic"
+  },
+  {
+   "id": "B451",
+   "x": 61.3,
+   "z": 209.3,
+   "w": 27.0,
+   "d": 25.6,
+   "h": 24.7,
+   "kind": "generic"
+  },
+  {
+   "id": "B452",
+   "x": 27.3,
+   "z": 209.3,
+   "w": 20.2,
+   "d": 24.5,
+   "h": 13.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B550",
+   "x": 120.8,
+   "z": 205.9,
+   "w": 25.2,
+   "d": 21.2,
+   "h": 23.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B551",
+   "x": 154.8,
+   "z": 239.9,
+   "w": 25.3,
+   "d": 27.7,
+   "h": 13.7,
+   "kind": "generic"
+  },
+  {
+   "id": "B650",
+   "x": 242.4,
+   "z": 205.0,
+   "w": 26.4,
+   "d": 24.1,
+   "h": 23.2,
+   "kind": "generic"
+  },
+  {
+   "id": "B651",
+   "x": 208.4,
+   "z": 239.0,
+   "w": 26.4,
+   "d": 30.0,
+   "h": 43.4,
+   "kind": "generic"
+  },
+  {
+   "id": "B652",
+   "x": 242.4,
+   "z": 239.0,
+   "w": 26.3,
+   "d": 23.2,
+   "h": 8.7,
+   "kind": "generic"
+  },
+  {
+   "id": "B653",
+   "x": 208.4,
+   "z": 205.0,
+   "w": 29.6,
+   "d": 23.0,
+   "h": 32.8,
+   "kind": "generic"
+  },
+  {
+   "id": "B750",
+   "x": 296.9,
+   "z": 241.1,
+   "w": 18.7,
+   "d": 22.3,
+   "h": 42.6,
+   "kind": "generic"
+  },
+  {
+   "id": "B751",
+   "x": 296.9,
+   "z": 207.1,
+   "w": 24.4,
+   "d": 24.2,
+   "h": 30.0,
+   "kind": "generic"
+  },
+  {
+   "id": "B752",
+   "x": 330.9,
+   "z": 207.1,
+   "w": 29.5,
+   "d": 20.8,
+   "h": 13.5,
+   "kind": "generic"
+  }
+ ],
+ "facilities": [
+  {
+   "id": "FS1",
+   "type": "fire",
+   "name": "Koramangala Fire Station",
+   "node": "N50",
+   "phone": "080-2553 1001",
+   "units": [
+    "Fire Engine FE-12",
+    "Ladder LT-3"
+   ]
+  },
+  {
+   "id": "FS2",
+   "type": "fire",
+   "name": "Indiranagar Fire Station",
+   "node": "N08",
+   "phone": "080-2528 4460",
+   "units": [
+    "Fire Engine FE-07"
+   ]
+  },
+  {
+   "id": "H1",
+   "type": "hospital",
+   "name": "St. Martha City Hospital",
+   "node": "N01",
+   "phone": "080-4011 2200",
+   "units": [
+    "Ambulance ALS-21"
+   ]
+  },
+  {
+   "id": "H2",
+   "type": "hospital",
+   "name": "Manipal Northside Hospital",
+   "node": "N68",
+   "phone": "080-2502 4444",
+   "units": [
+    "Ambulance ALS-08"
+   ]
+  },
+  {
+   "id": "PS1",
+   "type": "police",
+   "name": "Ashok Nagar Police Station",
+   "node": "N63",
+   "phone": "080-2294 2585",
+   "units": [
+    "Patrol Unit HY-4"
+   ]
+  }
+ ],
+ "incident": {
+  "buildingId": "BLDG-INC",
+  "name": "Halcyon Engineering Block C",
+  "address": "Plot 14, Outer Ring Road, Bengaluru 560103",
+  "floors": 6,
+  "affectedFloor": 2,
+  "accessNode": "N25",
+  "type": "Structure fire"
+ },
+ "note": "Synthetic district for simulation only."
+}
